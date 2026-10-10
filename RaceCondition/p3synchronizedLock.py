@@ -1,6 +1,9 @@
 """
 Activity 1 - Program 3
 
+GenAI Assistance
+not needed, easy lang naman hahahaha hambugon
+
 Synch using lock
 
 Two customer threads compete for one remaining ticket.
