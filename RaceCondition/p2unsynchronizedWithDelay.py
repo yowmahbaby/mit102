@@ -2,6 +2,9 @@
 Activity 1 - Program 2
 Unsynch Implementation with delay
 
+GenAI Assistance
+not needed, easy lang naman hahahaha hambugon
+
 Two customer threads compete for one remaining ticket.
 A short delay is inserted after reading the shared variable.
 No lock or other synchronization mechanism is used.
