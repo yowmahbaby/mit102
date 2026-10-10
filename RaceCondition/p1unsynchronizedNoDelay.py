@@ -2,6 +2,10 @@
 Activity 1 - Program 1
 Unsynch Implementation without delay
 
+GenAI Assistance
+not needed, easy lang naman hahahaha hambugon
+
+
 Two customer threads compete for one remaining ticket.
 No lock and no artificial processing delay are used.
 """
