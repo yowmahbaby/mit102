@@ -11,7 +11,7 @@ A repository for my submissions in MIT102.
 - Shortest Job Next (SJN)
 - Round Robin (RR)
 - Priority Scheduling
-For the input text file ["process.txt"](/CPU_Scheduler/cpu_scheduler.py)
+For the input text file ["process.txt"](/CPU_Scheduler/process.txt)
 
 ## Module 6 - Concurrent Processes
 Preventing Race Conditions Using Multithreading
